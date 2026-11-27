@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <a href="https://portfolio-neon-beta-0mnqvgxwst.vercel.app"><img src="https://img.shields.io/badge/Portfolio-explore_the_3D_island-E76F51?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mykhailomishchenko"><img src="https://img.shields.io/badge/LinkedIn-mykhailomishchenko-264653?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mishchenko.mykhailo@gmail.com"><img src="https://img.shields.io/badge/Email-get_in_touch-2A9D8F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Kyiv_·_Remote-US_hours_overlap-F4A261?style=for-the-badge" alt="Kyiv, remote, full overlap with US Eastern time" />
@@ -11,6 +12,8 @@
 ### Hi, I'm Myko 👋
 
 Senior Frontend Engineer with 6+ years of React and TypeScript, mostly on data-heavy B2B products. My core is the frontend: big real-time grids, performance work, and rewriting legacy code without stopping releases. I also ship fullstack features on .NET and Node.js with AI agents, through a multi-agent Claude Code workflow I designed and use every day.
+
+🏝️ **[Explore my work on an interactive 3D island →](https://portfolio-neon-beta-0mnqvgxwst.vercel.app)**
 
 ### What I'm working on
 
